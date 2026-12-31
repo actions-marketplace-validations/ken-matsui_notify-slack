@@ -30,10 +30,10 @@
 		"toml": "^4.1.1"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.4.13",
+		"@biomejs/biome": "2.6.12",
 		"@slack/types": "^2.19.0",
 		"@types/node": "^25.6.0",
-		"esbuild": "^0.28.0",
+		"esbuild": "^0.28.2",
 		"js-yaml": "^4.1.1",
 		"typescript": "^6.0.3"
 	}
